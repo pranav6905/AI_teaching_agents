@@ -1,0 +1,259 @@
+{
+  "1": {
+    "stage": "foundational_stage",
+    "structure": "5+3+3+4 (Years 4-5 of Foundational)",
+    "focus": "Play-based, Inquiry-based learning, FLN (Foundational Literacy and Numeracy)",
+    "allowed_domains": ["languages (mother tongue)", "mathematics (numeracy)", "arts", "physical_play"],
+    "allowed_topics": [
+      "numbers 1-99 (recognition)",
+      "counting objects",
+      "shapes (circle, triangle, rectangle)",
+      "colors and patterns",
+      "my family and home",
+      "hygiene and cleanliness",
+      "poems and storytelling",
+      "drawing and coloring"
+    ],
+    "forbidden_topics": [
+      "complex sentences",
+      "formal grammar rules",
+      "multiplication",
+      "division",
+      "written exams (rote)",
+      "abstract scientific concepts"
+    ],
+    "max_depth": "familiarization_and_play"
+  },
+  "2": {
+    "stage": "foundational_stage",
+    "structure": "5+3+3+4 (Final year of Foundational)",
+    "focus": "Achieving basic literacy and numeracy by end of grade",
+    "allowed_domains": ["languages", "mathematics", "arts", "play"],
+    "allowed_topics": [
+      "numbers up to 999",
+      "addition (2-digit)",
+      "subtraction (simple)",
+      "measurement (non-standard units like handspan)",
+      "seasons and weather",
+      "helping others (ethics)",
+      "plants and animals nearby",
+      "visual art and craft"
+    ],
+    "forbidden_topics": [
+      "carrying/borrowing (complex)",
+      "fractions",
+      "historical dates",
+      "definitions of science terms",
+      "computer theory"
+    ],
+    "max_depth": "fluency_and_competency"
+  },
+  "3": {
+    "stage": "preparatory_stage",
+    "structure": "5+3+3+4 (Year 1 of Preparatory)",
+    "focus": "Transition from play to textbooks; Formal EVS and Math introduction",
+    "allowed_domains": ["languages", "mathematics", "environmental_studies (EVS)", "arts"],
+    "allowed_topics": [
+      "4-digit numbers",
+      "multiplication tables",
+      "division (concept)",
+      "reading time (clock)",
+      "money (rupees/paise)",
+      "water and food (needs)",
+      "maps of neighborhood",
+      "local festivals"
+    ],
+    "forbidden_topics": [
+      "decimals",
+      "geometry proofs",
+      "algebra",
+      "civics (government structure)",
+      "chemical reactions"
+    ],
+    "max_depth": "conceptual_discovery"
+  },
+  "4": {
+    "stage": "preparatory_stage",
+    "structure": "5+3+3+4 (Year 2 of Preparatory)",
+    "focus": "Interactive classroom learning; Reading to learn",
+    "allowed_domains": ["languages", "mathematics", "EVS"],
+    "allowed_topics": [
+      "large numbers (lakhs)",
+      "fractions (types and visual)",
+      "perimeter and area (grid based)",
+      "factors and multiples",
+      "force, work, and energy (basic)",
+      "states of matter",
+      "renewable resources",
+      "waste management"
+    ],
+    "forbidden_topics": [
+      "percentages",
+      "ratio and proportion",
+      "abstract algebra",
+      "periodic table",
+      "human reproduction details"
+    ],
+    "max_depth": "experiential_understanding"
+  },
+  "5": {
+    "stage": "preparatory_stage",
+    "structure": "5+3+3+4 (Final year of Preparatory)",
+    "focus": "Bridge to Middle Stage; abstract concepts in Math/Science",
+    "allowed_domains": ["languages", "mathematics", "EVS"],
+    "allowed_topics": [
+      "operations on large numbers",
+      "decimals and percentages",
+      "geometry (angles, circles)",
+      "data handling (graphs)",
+      "human body systems (digestive, skeletal)",
+      "solar system",
+      "natural disasters",
+      "constitution (rights intro)"
+    ],
+    "forbidden_topics": [
+      "linear equations",
+      "trigonometry",
+      "organic chemistry",
+      "physics formulas (v=u+at)",
+      "economics graphs"
+    ],
+    "max_depth": "application_and_logic"
+  },
+  "6": {
+    "stage": "middle_stage",
+    "structure": "5+3+3+4 (Year 1 of Middle)",
+    "focus": "Introduction of Subject Teachers; Experiential learning; Vocational skills",
+    "allowed_domains": ["mathematics", "science", "social_sciences", "vocational_skills", "coding"],
+    "allowed_topics": [
+      "integers (negative numbers)",
+      "algebra (introduction to variables)",
+      "ratio and proportion",
+      "basic geometry (2D/3D shapes)",
+      "electricity and circuits",
+      "separation of substances",
+      "coding (basic logic/scratch)",
+      "vocational crafts (pottery/carpentry intro)",
+      "history (early civilizations)",
+      "local government"
+    ],
+    "forbidden_topics": [
+      "quadratic equations",
+      "calculus",
+      "complex chemical equations",
+      "sexual reproduction",
+      "macroeconomics"
+    ],
+    "max_depth": "conceptual_and_vocational_intro"
+  },
+  "7": {
+    "stage": "middle_stage",
+    "structure": "5+3+3+4 (Year 2 of Middle)",
+    "focus": "Deepening subject knowledge; Critical thinking",
+    "allowed_domains": ["mathematics", "science", "social_sciences", "vocational"],
+    "allowed_topics": [
+      "algebraic expressions",
+      "simple equations",
+      "lines and angles",
+      "exponents",
+      "acids, bases, and salts",
+      "respiration and transport in organisms",
+      "electric current effects",
+      "medieval history (architecture/culture)",
+      "markets and equality",
+      "coding (loops/conditionals)"
+    ],
+    "forbidden_topics": [
+      "trigonometry",
+      "logarithms",
+      "organic reaction mechanisms",
+      "genetics",
+      "inferential statistics"
+    ],
+    "max_depth": "analytical_reasoning"
+  },
+  "8": {
+    "stage": "middle_stage",
+    "structure": "5+3+3+4 (Final year of Middle)",
+    "focus": "Preparation for Secondary; Abstract scientific reasoning",
+    "allowed_domains": ["mathematics", "science", "social_sciences", "vocational"],
+    "allowed_topics": [
+      "rational numbers",
+      "linear equations in one variable",
+      "quadrilaterals",
+      "squares/cubes and roots",
+      "force and pressure",
+      "sound and light",
+      "cell structure",
+      "adolescence (hormones)",
+      "coding (simple apps/web)",
+      "modern history (nationalism)",
+      "judiciary and law"
+    ],
+    "forbidden_topics": [
+      "complex numbers",
+      "vectors",
+      "integration",
+      "quantum physics",
+      "advanced sociology"
+    ],
+    "max_depth": "critical_inquiry"
+  },
+  "9": {
+    "stage": "secondary_stage",
+    "structure": "5+3+3+4 (Year 1 of Secondary)",
+    "focus": "Multidisciplinary study; Depth and critical thinking; Choice flexibility",
+    "allowed_domains": ["mathematics", "science", "social_sciences", "humanities", "artificial_intelligence"],
+    "allowed_topics": [
+      "number systems (irrational)",
+      "polynomials",
+      "linear equations (2 variables)",
+      "geometry proofs (Euclid)",
+      "laws of motion (Newton)",
+      "gravitation",
+      "atoms and molecules",
+      "tissues and diversity",
+      "french revolution",
+      "constitutional design",
+      "economics (poverty as challenge)",
+      "AI (data and ethics)"
+    ],
+    "forbidden_topics": [
+      "matrices",
+      "calculus (limits/derivatives)",
+      "organic chemistry mechanisms",
+      "3D geometry vectors",
+      "game theory"
+    ],
+    "max_depth": "theoretical_and_practical_analysis"
+  },
+  "10": {
+    "stage": "secondary_stage",
+    "structure": "5+3+3+4 (Year 2 of Secondary)",
+    "focus": "Board exam readiness; Synthesis of concepts",
+    "allowed_domains": ["mathematics", "science", "social_sciences", "humanities"],
+    "allowed_topics": [
+      "real numbers",
+      "quadratic equations",
+      "arithmetic progressions",
+      "trigonometry (intro)",
+      "circles and tangents",
+      "chemical reactions",
+      "metals and non-metals",
+      "carbon and compounds",
+      "electricity (Ohm's law)",
+      "magnetic effects",
+      "heredity and evolution",
+      "nationalism in india",
+      "federalism and democracy"
+    ],
+    "forbidden_topics": [
+      "inverse trigonometry",
+      "relations and functions (advanced)",
+      "integration",
+      "semiconductors",
+      "political philosophy (advanced)"
+    ],
+    "max_depth": "comprehensive_synthesis"
+  }
+}
